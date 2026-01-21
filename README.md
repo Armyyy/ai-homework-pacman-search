@@ -1,6 +1,9 @@
-# AI Homework - Pacman Search
 
-This project implements search algorithms for the Pacman AI homework.
+## Note
+
+This assignment is based on the **CS188: Introduction to Artificial Intelligence** course from **UC Berkeley**.  
+The original project materials and structure are adapted for educational purposes.
+
 
 ## Student Information
 - **Name:** Tanatip Jindamanee
